@@ -1,0 +1,56 @@
+==============================
+ Log Monitor Script Running
+ Date: Fri Feb 20 16:18:01 IST 2026
+==============================
+
+--- Checking Failed SSH Attempts ---
+Total Failed SSH Attempts Found: 4
+⚠️  ALERT: Suspicious activity detected! 4 failed login attempts!
+
+--- Checking CPU Usage ---
+Current CPU Usage: 0.1%
+✅ CPU usage is normal.
+
+--- Monitoring Complete ---
+==============================
+ Log Monitor Script Running
+ Date: Fri Feb 20 16:19:01 IST 2026
+==============================
+
+--- Checking Failed SSH Attempts ---
+Total Failed SSH Attempts Found: 4
+⚠️  ALERT: Suspicious activity detected! 4 failed login attempts!
+
+--- Checking CPU Usage ---
+Current CPU Usage: 0.1%
+✅ CPU usage is normal.
+
+--- Monitoring Complete ---
+==============================
+ Log Monitor Script Running
+ Date: Fri Feb 20 16:20:01 IST 2026
+==============================
+
+--- Checking Failed SSH Attempts ---
+Total Failed SSH Attempts Found: 4
+⚠️  ALERT: Suspicious activity detected! 4 failed login attempts!
+
+--- Checking CPU Usage ---
+Current CPU Usage: 0.1%
+✅ CPU usage is normal.
+
+--- Monitoring Complete ---
+==============================
+ Log Monitor Script Running
+ Date: Fri Feb 20 16:21:01 IST 2026
+==============================
+
+--- Checking Failed SSH Attempts ---
+Total Failed SSH Attempts Found: 4
+⚠️  ALERT: Suspicious activity detected! 4 failed login attempts!
+
+--- Checking CPU Usage ---
+Current CPU Usage: 0.1%
+✅ CPU usage is normal.
+
+--- Monitoring Complete ---
